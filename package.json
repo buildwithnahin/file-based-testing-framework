@@ -1,0 +1,17 @@
+{
+  "name": "login-testing-lab",
+  "version": "1.0.0",
+  "description": "Login validation testing lab with text file input",
+  "main": "login.js",
+  "scripts": {
+    "test": "jest",
+    "test:file": "node testRunner.js",
+    "test:both": "npm run test:file && npm test"
+  },
+  "keywords": ["login", "testing", "validation", "jest"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

@@ -1,0 +1,39 @@
+Test Case 1: Valid Login
+Input: username=admin, password=1234
+Expected: Login Successful
+
+Test Case 2: Invalid Password
+Input: username=admin, password=wrong
+Expected: Invalid Credentials
+
+Test Case 3: Invalid Username
+Input: username=user, password=1234
+Expected: Invalid Credentials
+
+Test Case 4: Empty Username
+Input: username=, password=1234
+Expected: Empty Fields
+
+Test Case 5: Empty Password
+Input: username=admin, password=
+Expected: Empty Fields
+
+Test Case 6: Both Fields Empty
+Input: username=, password=
+Expected: Empty Fields
+
+Test Case 7: Wrong Username and Password
+Input: username=hacker, password=9999
+Expected: Invalid Credentials
+
+Test Case 8: Case Sensitive Username
+Input: username=Admin, password=1234
+Expected: Invalid Credentials
+
+Test Case 9: Case Sensitive Password
+Input: username=admin, password=1234a
+Expected: Invalid Credentials
+
+Test Case 10: Special Characters
+Input: username=admin@123, password=1234
+Expected: Invalid Credentials
